@@ -9,6 +9,7 @@ import { Process } from "./components/Process"
 import { Gallery } from "./components/Gallery"
 import { CTA } from "./components/CTA"
 import { Footer } from "./components/Footer"
+import { asset } from "./lib/asset"
 
 function PageReveal({ onDone }: { onDone: () => void }) {
   useEffect(() => {
@@ -25,7 +26,7 @@ function PageReveal({ onDone }: { onDone: () => void }) {
     >
       <div className="absolute inset-0 arch-grid opacity-40" aria-hidden />
       <motion.img
-        src="/images/logo.png"
+        src={asset("images/logo.png")}
         alt="M+C / STUDIO"
         className="relative h-10 md:h-12 w-auto"
         initial={{ opacity: 0, y: 8 }}

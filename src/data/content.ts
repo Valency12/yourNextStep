@@ -3,9 +3,11 @@
  * Update names, locations, links and copy here without touching components.
  */
 
+import { asset } from "../lib/asset"
+
 export const studio = {
   name: "M+C / STUDIO",
-  logo: "/images/logo.png",
+  logo: asset("images/logo.png"),
   tagline: "Diseño arquitectónico que equilibra estética, función y contexto.",
   email: "hola@mcstudio.mx",
   phone: "+52 81 0000 0000",
@@ -28,7 +30,7 @@ export const hero = {
   headline: ["ESPACIOS", "CON INTENCIÓN."],
   supporting: "Diseño arquitectónico que equilibra estética, función y contexto.",
   categories: "RESIDENCIAL / COMERCIAL / INTERIORISMO",
-  image: "/images/projects/casa-bosques.png",
+  image: asset("images/projects/casa-bosques.png"),
   imageAlt: "Residencia contemporánea con volumen de madera y espejo de agua",
   projectNumber: "01",
   coordinates: "25°41' N  —  100°19' W",
@@ -42,7 +44,7 @@ export const projects = [
     type: "Residencial",
     location: "Monterrey, N.L.",
     year: "2024",
-    image: "/images/projects/casa-altazano.png",
+    image: asset("images/projects/casa-altazano.png"),
   },
   {
     id: "02",
@@ -50,7 +52,7 @@ export const projects = [
     type: "Interiorismo",
     location: "San Pedro, N.L.",
     year: "2024",
-    image: "/images/projects/dept-cumbres.png",
+    image: asset("images/projects/dept-cumbres.png"),
   },
   {
     id: "03",
@@ -58,7 +60,7 @@ export const projects = [
     type: "Comercial",
     location: "Monterrey, N.L.",
     year: "2023",
-    image: "/images/projects/interior-lounge.png",
+    image: asset("images/projects/interior-lounge.png"),
   },
   {
     id: "04",
@@ -66,7 +68,7 @@ export const projects = [
     type: "Residencial",
     location: "Zona Sur, N.L.",
     year: "2023",
-    image: "/images/projects/casa-bosques.png",
+    image: asset("images/projects/casa-bosques.png"),
   },
   {
     id: "05",
@@ -74,7 +76,7 @@ export const projects = [
     type: "Residencial",
     location: "Cumbres, N.L.",
     year: "2024",
-    image: "/images/projects/casa-cumbres.png",
+    image: asset("images/projects/casa-cumbres.png"),
   },
   {
     id: "06",
@@ -82,7 +84,7 @@ export const projects = [
     type: "Residencial",
     location: "Monterrey, N.L.",
     year: "2023",
-    image: "/images/projects/casa-v.png",
+    image: asset("images/projects/casa-v.png"),
   },
 ]
 
@@ -90,7 +92,7 @@ export const philosophy = {
   headline: ["NO DISEÑAMOS ESPACIOS AISLADOS.", "DISEÑAMOS EXPERIENCIAS."],
   body: "Cada proyecto nace del entendimiento profundo del cliente, del lugar y de las necesidades reales de quienes lo habitarán. Diseñamos con propósito, cuidando cada detalle desde el concepto hasta la construcción.",
   cta: "Conoce el estudio",
-  planImage: "/images/plans/planta-baja.png",
+  planImage: asset("images/plans/planta-baja.png"),
 }
 
 export const services = [
@@ -164,32 +166,32 @@ export const gallery = [
   {
     id: "01",
     label: "Cocina",
-    image: "/images/gallery/kitchen.png",
+    image: asset("images/gallery/kitchen.png"),
   },
   {
     id: "02",
     label: "Estar",
-    image: "/images/gallery/living.png",
+    image: asset("images/gallery/living.png"),
   },
   {
     id: "03",
     label: "Comedor",
-    image: "/images/gallery/dining.png",
+    image: asset("images/gallery/dining.png"),
   },
   {
     id: "04",
     label: "Terraza",
-    image: "/images/gallery/terrace-view.png",
+    image: asset("images/gallery/terrace-view.png"),
   },
   {
     id: "05",
     label: "Exterior",
-    image: "/images/gallery/exterior-wood.png",
+    image: asset("images/gallery/exterior-wood.png"),
   },
   {
     id: "06",
     label: "Fachada",
-    image: "/images/gallery/exterior-dusk.png",
+    image: asset("images/gallery/exterior-dusk.png"),
   },
 ]
 
